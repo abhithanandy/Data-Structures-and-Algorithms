@@ -9,6 +9,5 @@ public:
             mp[nums[i]]=i;
         }
         return false;
-        
     }
 };
